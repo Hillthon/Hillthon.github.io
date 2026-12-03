@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Quan Yuan(袁泉)"
+title                    : "Quan Yuan"
 description              : ""
 url                      : "https://Hillthon.github.io"
 repository               : "Hillthon/Hillthon.github.io" # Update if using a different GitHub repository.
@@ -22,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Quan Yuan(袁泉)"
+  name             : "Quan Yuan"
   avatar           : "images/avatar.jpg"
   bio              : "Undergraduate Student at Chongqing University"
   location         : "Chongqing, China"
