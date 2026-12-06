@@ -9,8 +9,8 @@ author_profile: true
 
 # <span class="section-icon" aria-hidden="true">👋</span> About Me
 
-I am a fourth-year undergraduate student in the College of Computer Science at [Chongqing University](https://www.cqu.edu.cn/), advised by [Prof. Ning Wang](https://cs.cqu.edu.cn/info/1274/5175.htm).<br>
-Starting in September 2027, I will pursue graduate studies at [Peking University](https://www.pku.edu.cn/), under the supervision of [Prof. Wei Gao](https://www.ece.pku.edu.cn/info/1046/2483.htm).
+I am a fourth-year undergraduate student in the College of Computer Science at [Chongqing University](https://www.cqu.edu.cn/).<br>
+Starting in September 2027, I will pursue graduate studies at [Peking University](https://www.pku.edu.cn/).
 
 <div class="anchor" id="research-interests"></div>
 
